@@ -17,16 +17,16 @@ AI教练仅分组发题，不展示答案文件。A1 1–5，A2 6–10，A3 11�
 3. The new printer is more ___ than the old one. A. efficiency B. efficiently C. efficient D. efficiencies
 4. The meeting has been postponed ___ Monday. A. until B. during C. among D. since
 5. All visitors must ___ at reception. A. signing in B. sign in C. signed in D. signs in
-6. The staff ___ informed of the change yesterday. A. was B. were C. have D. being (assume individual staff members)
+6. All staff members ___ informed of the change yesterday. A. was B. were C. have D. being
 7. We are looking forward to ___ your team. A. meet B. met C. meeting D. meets
-8. The package arrived late ___ the bad weather. A. although B. because of C. despite D. unless
+8. The package arrived late ___ the bad weather. A. although B. because of C. because D. unless
 9. Applicants ___ have relevant experience will be contacted. A. who B. which C. whose D. whom
 10. The equipment must be checked ___ before use. A. care B. careful C. carefully D. caring
 11. If the shipment arrives tomorrow, we ___ the installation on Monday. A. began B. begin yesterday C. will begin D. beginning
 12. The company decided to ___ its product range. A. expand B. attend C. receive D. borrow
 13. Neither the supervisor nor the technicians ___ available at the moment. A. is B. are C. was D. be
 14. The new policy, ___ takes effect in June, applies to all employees. A. what B. which C. that D. whom
-15. Please let me know whether the requested items are ___ in stock. A. currently B. scarcely C. formerly D. mutually
+15. Please let me know whether the requested items are ___ in stock. A. currently B. current C. currency D. currents
 
 ### A4 阅读
 Email from Facilities to all employees:
