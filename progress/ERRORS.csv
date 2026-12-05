@@ -3,3 +3,6 @@ yige,Y-E0001,Y-D000-A,2026-12-05,G03,A2,wrong,GRAM,C us → D our,Y-G0001
 yige,Y-E0002,Y-D000-A,2026-12-05,G04,A4,wrong,GRAM,D since → A until,Y-G0002
 yige,Y-E0003,Y-D000-A,2026-12-05,G05,A7,wrong,COLL,A meet → C meeting,Y-G0003
 yige,Y-E0004,Y-X001,2026-12-05,V02,Q6,wrong,VOC,invoice → refund；a full refund 全额退款,Y-V0001
+yige,Y-E0005,Y-X002,2026-12-05,G04,Q2,wrong,GRAM,Although → Despite + 名词短语,Y-G0004
+yige,Y-E0006,Y-X002,2026-12-05,G05,Q3,wrong,GRAM,to revise → revising; consider doing,Y-G0005
+yige,Y-E0007,Y-X002,2026-12-05,G05,Q6,wrong,GRAM,submit → submitted; 过去分词后置定语,Y-G0006
