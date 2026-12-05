@@ -2,3 +2,4 @@ learner_id,item_id,skill_id,kind,prompt,answer,created_date,due_date,stage,statu
 yige,Y-G0001,G03,grammar,Please send ___ invoice by Friday (we/us/our/ours).,our; 后接名词,2026-12-05,2026-12-06,0,active,0,,Y-D000-A
 yige,Y-G0002,G04,grammar,The meeting has been postponed ___ Monday.,until; postpone until + 时间,2026-12-05,2026-12-06,0,active,0,,Y-D000-A
 yige,Y-G0003,G05,grammar,I look forward to ___ (hear) from you.,hearing; to 为介词,2026-12-05,2026-12-06,0,active,0,,Y-D000-A
+yige,Y-V0001,V02,vocabulary,商品不满意时申请全额退款：request a full ___,refund；区别 invoice receipt deposit,2026-12-05,2026-12-06,0,active,0,,Y-X001

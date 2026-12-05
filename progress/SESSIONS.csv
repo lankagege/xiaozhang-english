@@ -1,2 +1,3 @@
 learner_id,session_id,date,phase,mode,status,minutes,objective,independent_correct,objective_total,guessed,assisted,wrong,blank,reviewed,review_passed,expression_score,notes
 yige,Y-D000-A,2026-12-05,P0,diagnostic,completed,,语法词汇及短篇阅读,17,20,0,0,3,0,0,0,,用时未提供；未报告猜测或提示；分组3/5 4/5 5/5 5/5
+yige,Y-X001,2026-12-05,P0,extra,completed,,Part 5 额外强化,9,10,0,0,1,0,0,0,,用时未知；未报告猜测或提示；同日强化不推进间隔复习阶段
