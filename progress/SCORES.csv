@@ -1,1 +1,2 @@
 learner_id,score_id,date,type,source,conditions,raw_L,raw_L_total,raw_R,raw_R_total,scaled_L,scaled_R,scaled_total,conversion_source,notes
+yige,Y-D000-A,2026-12-05,diagnostic,原创诊断A,分组作答及组间讲解；用时未知,,,17,20,,,,,非标准化小样本；不换算托业分数

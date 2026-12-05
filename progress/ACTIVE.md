@@ -2,10 +2,10 @@
 learner_id: yige
 status: idle
 session_id: none
-next_session: Y-D000-A
+next_session: Y-D000-B
 current_group: none
 answered_question_ids: none
 pending_question_ids: none
-minutes_elapsed: 0
+minutes_elapsed: unknown
 review_events_written: none
-notes: 尚未开课。开始后记录原创新题文本/题目引用、实际答案和题组位置（公开仓库不存未授权个人答案或版权材料）。未完成不得推进主线。
+notes: Y-D000-A 已完成并归档。下一次先复习到期3项，再进行真实音频听力诊断。
