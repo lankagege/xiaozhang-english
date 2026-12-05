@@ -12,3 +12,6 @@ yige,Y-E0010,Y-X003,2026-12-05,G04,Q5,wrong,COLL,despite → regardless；regard
 yige,Y-E0011,Y-X003,2026-12-05,V02,Q7,wrong,VOC,increase → waive；waive charges,Y-V0002
 yige,Y-E0012,Y-X003,2026-12-05,G03,Q9,wrong,GRAM,it → those；替代复数名词,Y-G0008
 yige,Y-E0013,Y-X003,2026-12-05,G07,Q10,wrong,GRAM,will process → would have processed；过去反事实条件句,Y-G0009
+yige,Y-E0014,Y-X004,2026-12-05,G04,Q1,wrong,GRAM,Although → Despite + 名词短语,Y-G0004
+yige,Y-E0015,Y-X004,2026-12-05,G03,Q5,wrong,GRAM,them → those；比较句替代复数名词,Y-G0008
+yige,Y-E0016,Y-X004,2026-12-05,V02,Q8,wrong,VOC,charge → reimburse；报销差旅费用,Y-V0003
