@@ -2,10 +2,10 @@
 learner_id: yige
 status: idle
 session_id: none
-next_session: Y-D000-B
+next_session: Y-D000-C
 current_group: none
 answered_question_ids: none
 pending_question_ids: none
 minutes_elapsed: unknown
-review_events_written: none
-notes: Y-D000-A 已完成并归档。下一次先复习到期12项（优先让步结构、that/those、分词；使用新语境，非原题记忆），再进行真实音频听力诊断。
+review_events_written: Y-D000-B 全12项已归档
+notes: 诊断B完成；下一次优先复习到期3项（让步/因果、that/those、真实音频原因识别），再做表达诊断C。听力复习使用新音频。

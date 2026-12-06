@@ -17,3 +17,6 @@ yige,Y-E0015,Y-X004,2026-12-05,G03,Q5,wrong,GRAM,them → those；比较句替�
 yige,Y-E0016,Y-X004,2026-12-05,V02,Q8,wrong,VOC,charge → reimburse；报销差旅费用,Y-V0003
 yige,Y-E0017,Y-X005,2026-12-05,G03,Q2,wrong,GRAM,those → that；比较句替代单数 salary,Y-G0008
 yige,Y-E0018,Y-X005,2026-12-05,G04,Q4,wrong,GRAM,In spite of → Although；完整主谓从句,Y-G0004
+yige,Y-E0019,Y-D000-B,2026-12-06,G04,Review Q2,wrong,GRAM,Due to → Although；完整从句且为让步关系,Y-G0004
+yige,Y-E0020,Y-D000-B,2026-12-06,G03,Review Q4,wrong,GRAM,that → those；conditions复数,Y-G0008
+yige,Y-E0021,Y-D000-B,2026-12-06,L04,IIBC Part4 Q75,wrong,UNKNOWN,C → B；原因信息为员工身体不适；具体错因未确认,Y-L0001
