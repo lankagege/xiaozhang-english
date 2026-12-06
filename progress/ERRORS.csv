@@ -20,3 +20,11 @@ yige,Y-E0018,Y-X005,2026-12-05,G04,Q4,wrong,GRAM,In spite of → Although；完�
 yige,Y-E0019,Y-D000-B,2026-12-06,G04,Review Q2,wrong,GRAM,Due to → Although；完整从句且为让步关系,Y-G0004
 yige,Y-E0020,Y-D000-B,2026-12-06,G03,Review Q4,wrong,GRAM,that → those；conditions复数,Y-G0008
 yige,Y-E0021,Y-D000-B,2026-12-06,L04,IIBC Part4 Q75,wrong,UNKNOWN,C → B；原因信息为员工身体不适；具体错因未确认,Y-L0001
+yige,Y-E0022,Y-X006,2026-12-06,G04,Q1,wrong,GRAM,although → despite；名词短语,Y-G0004
+yige,Y-E0023,Y-X006,2026-12-06,G05,Q4,wrong,GRAM,installing → installed；设备被安装,Y-G0006
+yige,Y-E0024,Y-X007,2026-12-06,G04,Q1,wrong,GRAM,Although → Despite；名词短语,Y-G0004
+yige,Y-E0025,Y-X007,2026-12-06,G04,Q4,wrong,GRAM,Due to → Although；完整让步从句,Y-G0004
+yige,Y-E0026,Y-X007,2026-12-06,G04,Q6,wrong,GRAM,because → because of；名词短语,Y-G0004
+yige,Y-E0027,Y-X007,2026-12-06,G04,Q10,wrong,GRAM,Even though → In spite of；declining demand为名词短语,Y-G0004
+yige,Y-E0028,Y-X008,2026-12-06,G04,Q2,wrong,GRAM,Due to → Because；完整原因从句,Y-G0004
+yige,Y-E0029,Y-X008,2026-12-06,V02,Q9,wrong,VOC,refunded → charged；be charged a fee 被收费,Y-V0003
