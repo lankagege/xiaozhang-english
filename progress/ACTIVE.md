@@ -2,10 +2,10 @@
 learner_id: yige
 status: idle
 session_id: none
-next_session: Y-D000-C
+next_session: Y-D000-F（待安排完整模拟；短时可先Y-D001）
 current_group: none
 answered_question_ids: none
 pending_question_ids: none
 minutes_elapsed: unknown
-review_events_written: Y-D000-B 全12项已归档
-notes: 诊断B完成；下一次优先复习到期3项（让步/因果、that/those、真实音频原因识别），再做表达诊断C。听力复习使用新音频。
+review_events_written: Y-D000-C 两项语法已归档
+notes: A/B/C诊断完成；听力Y-L0001尚未复测且保持12月7日到期。下次优先真实新音频及到期复习，再安排完整模拟或短时阅读训练；主线完成计数0。

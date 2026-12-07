@@ -28,3 +28,11 @@ yige,Y-E0026,Y-X007,2026-12-06,G04,Q6,wrong,GRAM,because → because of；名词
 yige,Y-E0027,Y-X007,2026-12-06,G04,Q10,wrong,GRAM,Even though → In spite of；declining demand为名词短语,Y-G0004
 yige,Y-E0028,Y-X008,2026-12-06,G04,Q2,wrong,GRAM,Due to → Because；完整原因从句,Y-G0004
 yige,Y-E0029,Y-X008,2026-12-06,V02,Q9,wrong,VOC,refunded → charged；be charged a fee 被收费,Y-V0003
+yige,Y-E0030,Y-D000-C,2026-12-07,G04,Review Q1,wrong,GRAM,Even though → Despite；名词短语,Y-G0004
+yige,Y-E0031,Y-D000-C,2026-12-07,G04,Review Q5,wrong,GRAM,Even though → In spite of；rising material costs为名词短语,Y-G0004
+yige,Y-E0032,Y-D000-C,2026-12-07,T03,Translation Q10,wrong,COLL,change the day → reschedule；if it rains tomorrow 更自然,Y-T0001
+yige,Y-E0033,Y-D000-C,2026-12-07,T02,Translation Q11,wrong,GRAM,when will deliver → when this product can be shipped；缺主语及间接疑问语序,Y-T0002
+yige,Y-E0034,Y-D000-C,2026-12-07,T02,Translation Q12,wrong,GRAM,other function → other functions；this modification 更自然,Y-T0003
+yige,Y-E0035,Y-D000-C,2026-12-07,T02,Translation Q13,wrong,GRAM,more easier → easier to use；last year's version；避免重复比较级,Y-T0004
+yige,Y-E0036,Y-D000-C,2026-12-07,T02,Email Q14,wrong,GRAM,sorry about that → sorry that；on tomorrow → tomorrow,Y-T0005
+yige,Y-E0037,Y-D000-C,2026-12-07,T03,Email Q14,wrong,COLL,reschedule the meeting for + 具体时间；避免重复请求,Y-T0006
