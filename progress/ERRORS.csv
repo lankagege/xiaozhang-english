@@ -36,3 +36,13 @@ yige,Y-E0034,Y-D000-C,2026-12-07,T02,Translation Q12,wrong,GRAM,other function �
 yige,Y-E0035,Y-D000-C,2026-12-07,T02,Translation Q13,wrong,GRAM,more easier → easier to use；last year's version；避免重复比较级,Y-T0004
 yige,Y-E0036,Y-D000-C,2026-12-07,T02,Email Q14,wrong,GRAM,sorry about that → sorry that；on tomorrow → tomorrow,Y-T0005
 yige,Y-E0037,Y-D000-C,2026-12-07,T03,Email Q14,wrong,COLL,reschedule the meeting for + 具体时间；避免重复请求,Y-T0006
+yige,Y-E0038,Y-X009,2026-12-07,G04,Q4,wrong,GRAM,Despite → Because；经理缺席为原因且后接完整从句,Y-G0004
+yige,Y-E0039,Y-X009,2026-12-07,G03,Q5,wrong,GRAM,function → functions；any of the other + 复数名词,Y-T0003
+yige,Y-E0040,Y-X009,2026-12-07,G06,Q9,wrong,GRAM,does it cost → it will cost；间接疑问句陈述语序,Y-T0002
+yige,Y-E0041,Y-X009,2026-12-07,V02,Q10,wrong,VOC,refunded → charged；be charged an additional fee,Y-V0003
+yige,Y-E0042,Y-X010,2026-12-07,G04,Q8,wrong,GRAM,Even though → Due to；设备反复故障是原因且为名词短语,Y-G0004
+yige,Y-E0043,Y-X010,2026-12-07,V02,Q10,wrong,VOC,refund → replace；replace A with B 用B替换A,Y-V0004
+yige,Y-E0044,Y-X011,2026-12-07,V02,Q2,wrong,VOC,reimburse → replace；更换有缺陷的商品,Y-V0004
+yige,Y-E0045,Y-X011,2026-12-07,V02,Q10,wrong,VOC,increase → waive；免除取消费,Y-V0002
+yige,Y-E0046,Y-X012,2026-12-07,V02,Q1,wrong,VOC,waived → reimbursed；员工垫付住宿费凭收据报销,Y-V0003
+yige,Y-E0047,Y-X012,2026-12-07,G03,Q7,wrong,GRAM,proposal → proposals；each of the + 复数名词；each 为单数中心,Y-G0010
