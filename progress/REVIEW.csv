@@ -3,7 +3,7 @@ yige,Y-G0001,G03,grammar,Please send ___ invoice by Friday (we/us/our/ours).,our
 yige,Y-G0002,G04,grammar,The meeting has been postponed ___ Monday.,until; postpone until + 时间,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-D000-A
 yige,Y-G0003,G05,grammar,I look forward to ___ (hear) from you.,hearing; to 为介词,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-D000-A
 yige,Y-V0001,V02,vocabulary,商品不满意时申请全额退款：request a full ___,refund；区别 invoice receipt deposit,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X001
-yige,Y-G0004,G04,grammar,分别填入让步和原因表达：___ the heavy rain；___ it was raining,让步 despite/in spite of + 名词性成分或 although/even though + 从句；原因 because of/due to + 名词性成分或 because + 从句,2026-12-05,2026-12-08,0,active,2,2026-12-07,Y-X002
+yige,Y-G0004,G04,grammar,分别填入让步和原因表达：___ the heavy rain；___ it was raining,让步 despite/in spite of + 名词性成分或 although/even though + 从句；原因 because of/due to + 名词性成分或 because + 从句,2026-12-05,2026-12-09,0,active,3,2026-12-08,Y-X002
 yige,Y-G0005,G05,grammar,We are considering ___ (change) suppliers.,changing; consider doing,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X002
 yige,Y-G0006,G05,grammar,The report ___ (prepare) by the team is ready.,prepared; 被动关系的过去分词后置定语；equipment installed 对比 engineers working,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X002
 yige,Y-G0007,G04,grammar,Everyone may apply ___ of age.,regardless；despite 不接 of,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X003
@@ -12,11 +12,17 @@ yige,Y-G0008,G03,grammar,Our price is lower than ___ of our competitor; Our pric
 yige,Y-G0009,G07,grammar,Had we known earlier we ___ (act) differently.,would have acted；过去反事实条件句,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X003
 yige,Y-V0003,V02,vocabulary,报销差旅费与收取取消费：___ employees for travel expenses；be ___ a cancellation fee,reimburse；charged；refund 表示退款,2026-12-05,2026-12-09,1,active,0,2026-12-06,Y-X004
 yige,Y-L0001,L04,listening,使用新的真实音频识别额外任务分配的明确原因,依据音频事实而不是场景推测,2026-12-06,2026-12-07,0,active,0,,Y-D000-B
-yige,Y-T0001,T03,expression,用英文表达如果明天下雨我们就改期,reschedule if it rains tomorrow；避免 change the day,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-T0002,T02,expression,请告诉我订单何时可以发货,Please tell me when the order can be shipped. 间接疑问句陈述语序；情态被动,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-T0003,T02,expression,这次修改不会影响其他功能,This modification will not affect other functions. other + 复数名词（此语境）,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-T0004,T02,expression,与去年版本相比新版本更容易使用,Compared with last year's version; easier to use；不重复比较级,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-T0005,T02,expression,用 sorry 表达明天不能出席会议,I'm sorry that I can't attend tomorrow's meeting. sorry that / sorry for doing / sorry about + 名词；tomorrow前不加on,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-T0006,T03,expression,礼貌地请求将会议改到一个具体时间,Would it be possible to reschedule the meeting for Thursday afternoon? 给出具体时间；不重复,2026-12-07,2026-12-08,0,active,0,,Y-D000-C
-yige,Y-V0004,V02,vocabulary,用新产品替换有缺陷的产品：___ the defective item with a new one,replace A with B；区别 refund 退款、reimburse 报销、repair 修理,2026-12-07,2026-12-08,0,active,0,,Y-X010
-yige,Y-G0010,G03,grammar,Each of the ___ (proposal) is evaluated separately.,proposals；each of the + 复数可数名词；each of结构作主语通常配单数谓语,2026-12-07,2026-12-08,0,active,0,,Y-X012
+yige,Y-T0001,T03,expression,用英文表达如果明天下雨我们就改期,reschedule if it rains tomorrow；避免 change the day,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-T0002,T02,expression,请告诉我订单何时可以发货,Please tell me when the order can be shipped. 间接疑问句陈述语序；情态被动,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-T0003,T02,expression,这次修改不会影响其他功能,This modification will not affect other functions. other + 复数名词（此语境）,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-T0004,T02,expression,与去年版本相比新版本更容易使用,Compared with last year's version; easier to use；不重复比较级,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-T0005,T02,expression,用 sorry 表达明天不能出席会议,I'm sorry that I can't attend tomorrow's meeting. sorry that / sorry for doing / sorry about + 名词；tomorrow前不加on,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-T0006,T03,expression,礼貌地请求将会议改到一个具体时间,Would it be possible to reschedule the meeting for Thursday afternoon? 给出具体时间；不重复,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-D000-C
+yige,Y-V0004,V02,vocabulary,用新产品替换有缺陷的产品：___ the defective item with a new one,replace A with B；区别 refund 退款、reimburse 报销、repair 修理,2026-12-07,2026-12-09,0,active,1,2026-12-08,Y-X010
+yige,Y-G0010,G03,grammar,Each of the ___ (proposal) is evaluated separately.,proposals；each of the + 复数可数名词；each of结构作主语通常配单数谓语,2026-12-07,2026-12-11,1,active,0,2026-12-08,Y-X012
+yige,Y-G0011,G01,grammar,The results appear ___ (consistent/consistently/consistency/consist).,2026-12-08,2026-12-09,0,active,0,,consistent；系动词接形容词；对比实义动词副词
+yige,Y-G0012,G02,grammar,By the time the meeting begins tomorrow we ___ (finish/will have finished/had finished/finishing).,2026-12-08,2026-12-09,0,active,0,,will have finished；将来完成时
+yige,Y-G0013,G02,grammar,Each proposal ___ a different approach (offer/offers/offering/to offer).,2026-12-08,2026-12-09,0,active,0,,offers；有限谓语及主谓一致
+yige,Y-V0005,V03,vocabulary,Records must comply with regulations: maintained ___ the rules (in response to/in accordance with/on behalf of/in advance of).,2026-12-08,2026-12-09,0,active,0,,in accordance with；对比回应与提前
+yige,Y-R0001,R072,reading,新双篇阅读四选一：价格数量折扣与配送限制,2026-12-08,2026-12-09,0,active,0,,跨篇核对并计算；不重复原题
+yige,Y-R0002,R073,reading,新双篇阅读四选一：日期及作者提及事件的目的,2026-12-08,2026-12-09,0,active,0,,依据因果关系及人物身份
