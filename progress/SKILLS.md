@@ -35,3 +35,13 @@ learner_id: yige。等级 U/1/2/3/4 见 WORKFLOW.md。未充分取样的能力�
 - V02: replace/reimburse/waive/refund 混淆，后续多题正确但需跨日复测。
 - R05: 主线16/20，额外21/30；R06 7/8；R071 4/4；R072 3/5；R073 数字及作者意图错误，618秒外部中断不评速度。
 - 保留既有等级；无真实音频新证据。详见 daily/2026-12-08.md。
+
+## 2026-12-09 evidence
+- G01: D05 Q14正确/Q18错误；X16 Q1/5正确 Q8错误；X17 Q1正确 Q2/4/9错误。系动词/实义动词/被动副词为首要弱项。
+- G02/G03: 将来完成时、each of 单数谓语、our均跨日正确。
+- G04/V03: despite及although正确；regardless初错后同日纠正；in accordance with及in response to正确。
+- G05/G06/G07: 过去分词定语、动名词、比较级及过去反事实正确；建议类虚拟语气X17 Q8错误。
+- V02: charge及replace初错后同日纠正；deposit与reimbursement混淆；refund、waive、receipt正确。
+- R05: 主线16/20 (250s)，额外14/20 (309s)；R072/R073 双篇4/5 (311s有效)，费用计算仍错，作者意图跨日正确。
+- L04: 自报真实音频一遍，B/C/A；先前批改3/3未独立核验，不升级或计确认成绩。
+- 保留等级；详见 daily/2026-12-09.md。
